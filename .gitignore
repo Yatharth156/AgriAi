@@ -1,0 +1,172 @@
+# ============================================================
+# AgriAI — monorepo .gitignore
+# Covers: backend/ (Python/FastAPI) and frontend/ (Vite/React)
+# ============================================================
+
+# ------------------------------------------------------------
+# General / Dependencies
+# ------------------------------------------------------------
+node_modules/
+frontend/node_modules/
+
+# ------------------------------------------------------------
+# Python / Backend
+# ------------------------------------------------------------
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Python Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+backend/.venv/
+backend/venv/
+backend/env/
+
+# Translations
+*.mo
+*.pot
+
+# Django / Flask / Scrapy
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+instance/
+.webassets-cache
+.scrapy
+
+# Sphinx / PyBuilder / Jupyter / IPython
+docs/_build/
+.pybuilder/
+target/
+.ipynb_checkpoints
+profile_default/
+ipython_config.py
+
+# Package managers
+.pdm.toml
+.pdm-python
+.pdm-build/
+__pypackages__/
+
+# Celery / SageMath
+celerybeat-schedule
+celerybeat.pid
+*.sage.py
+
+# Type checking / Linters
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+cython_debug/
+.ruff_cache/
+.pypirc
+
+# ------------------------------------------------------------
+# Node / Frontend Build & Cache
+# ------------------------------------------------------------
+
+frontend/.cache/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.output/
+frontend/.nitro/
+frontend/.vinxi/
+frontend/.wrangler/
+
+# Vite / TanStack
+frontend/.tanstack/
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# ------------------------------------------------------------
+# Environment variables (preserve .env.example)
+# ------------------------------------------------------------
+.env
+.env.*
+*.env
+*.env.local
+backend/.env
+backend/.env.*
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+!.env.example
+!**/.env.example
+
+# ------------------------------------------------------------
+# Editor / OS
+# ------------------------------------------------------------
+
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.bak
+*~
+.idea/
+.vscode/settings.json
+*.suo
+*.user
+
+# Cursor AI
+.cursorignore
+.cursorindexingignore
+
+# Lovable workspace metadata (local only)
+frontend/.workspace/
+frontend/.lovable/
+
+# ============================================================
+# DO NOT ignore model files (*.pkl) — they are required at
+# runtime and must be committed or supplied via deployment.
+# ============================================================
